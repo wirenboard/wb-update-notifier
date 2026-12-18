@@ -1,0 +1,13 @@
+#!/bin/sh
+# Ask for a reboot if a package requested one by touching
+# /run/reboot-required (Debian Policy 9.12). /run is a tmpfs,
+# so the message is gone after the reboot.
+
+[ -e /run/reboot-required ] || exit 0
+
+echo "*** System restart required ***"
+if [ -s /run/reboot-required.pkgs ]; then
+	echo "Requested by:"
+	sort -u /run/reboot-required.pkgs | sed 's/^/  /'
+fi
+echo

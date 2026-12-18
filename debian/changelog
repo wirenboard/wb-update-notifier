@@ -1,3 +1,11 @@
+wb-update-notifier (0.1.3) stable; urgency=medium
+
+  * Show "System restart required" in the console banner while
+    /run/reboot-required exists, with the packages from
+    /run/reboot-required.pkgs that requested the reboot
+
+ -- Nikolay Korotkiy <nikolay.korotkiy@wirenboard.com>  Fri, 18 Dec 2026 17:07:28 +0400
+
 wb-update-notifier (0.1.2) stable; urgency=medium
 
   * Add LICENSE (MIT-WB): Wiren Board as the copyright holder, 2022 as the first
