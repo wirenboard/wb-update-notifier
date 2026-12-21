@@ -12,3 +12,5 @@ Architecture: all
 Depends: ${shlibs:Depends}, ${misc:Depends}, apt (>= 1.4.10)
 Description: Wiren Board update notifier
  Displaying information about the need to update obsolete packages to the WirenBoard console banner.
+ Also shows that a reboot is required when a package requested one
+ via /run/reboot-required.
